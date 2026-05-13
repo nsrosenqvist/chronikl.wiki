@@ -1,4 +1,4 @@
-# chronikl Documentation
+# chronikl
 
 AI-powered release notes for your team. Bring your own model, bring your own API key. Designed to run inside your release workflow.
 
@@ -23,7 +23,3 @@ New to chronikl? Start here:
 - **[CLI Reference](07-CLI-Reference)** — every command and flag.
 - **[Licensing](08-Licensing)** — free tier, commercial activation.
 - **[Troubleshooting](09-Troubleshooting)** — common issues and solutions.
-
----
-
-[Website](https://chronikl.dev) · [GitHub](https://github.com/nsrosenqvist/chronikl) · [Report an Issue](https://github.com/nsrosenqvist/chronikl/issues)
